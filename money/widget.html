@@ -57,7 +57,9 @@
 .mr-card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
 .mr-card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -24px rgba(0,0,0,.35)}
 .mr-cover{aspect-ratio:3/4;padding:20px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative}
-.mr-grid.v .mr-cover{aspect-ratio:16/10}
+.mr-cover.img{aspect-ratio:1/1;padding:0;background:#f4f1ea;display:block;overflow:hidden}
+.mr-cover.img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.mr-card:hover .mr-cover.img img{transform:scale(1.04)}
 .mr-cover small{font-size:11px;font-weight:800;letter-spacing:.14em;opacity:.85}
 .mr-cover strong{font-size:22px;font-weight:900;line-height:1.2;letter-spacing:-0.04em}
 .mr-grid.v .mr-cover strong{font-size:24px}
@@ -111,7 +113,7 @@
 .mr-faq details[open] summary:after{content:"–"}
 .mr-faq details p{margin-top:12px;color:var(--mut);font-size:15px;line-height:1.75;max-width:70ch}
 /* footer */
-.mr-note{font-size:12.5px;color:var(--mut);line-height:1.7;border-top:1px solid var(--line);padding:28px 0}
+.mr-note{font-size:12.5px;color:var(--mut);line-height:1.8;border-top:1px solid var(--line);padding:28px 0 36px}.mr-note a{text-decoration:underline}
 .mr-foot{background:var(--ink);color:#9a9a93;font-size:12.5px;padding:30px 0 40px;line-height:1.8}
 .mr-foot a{text-decoration:underline}
 @media(max-width:960px){.mr-routes{grid-template-columns:repeat(2,1fr)}.mr-grid{grid-template-columns:repeat(2,1fr)}.mr-grid.v{grid-template-columns:1fr 1fr}.mr-pass{grid-template-columns:1fr}.mr-how{grid-template-columns:1fr 1fr}}
@@ -121,21 +123,21 @@
 <div class="mr">
   <header class="mr-nav"><div class="w">
     <a class="mr-logo" href="#mr-top"><b>₩</b>머니루트</a>
-    <nav><a href="#mr-routes">부업 루트</a><a href="#mr-shop">전자책·VOD</a><a href="#mr-pass">올패스</a><a href="#mr-faq">FAQ</a></nav>
-    <a class="mr-nbtn" href="/money-room">내 강의실</a>
+    <nav><a href="#mr-routes">부업 루트</a><a href="#mr-shop">전자책</a><a href="#mr-free">무료 자료</a><a href="#mr-faq">FAQ</a></nav>
+    <a class="mr-nbtn" href="#mr-shop">전자책 보기</a>
   </div></header>
 
   <section class="mr-hero" id="mr-top"><div class="w">
-    <div class="eb">MONEY ROUTE · 부업 전자책 &amp; VOD</div>
+    <div class="eb">MONEY ROUTE · 부업 전자책</div>
     <h1 style="margin-top:16px">월급 말고,<br><em>루트 하나 더.</em></h1>
-    <p class="lead">직접 해보고 돈이 된 부업만 골라 전자책과 VOD로 정리했습니다. 이론 말고, 오늘 저녁에 바로 따라 하는 순서로.</p>
+    <p class="lead">직접 해보고 돈이 된 부업만 골라 전자책으로 정리했습니다. 이론 말고, 오늘 저녁에 바로 따라 하는 순서로.</p>
     <div class="mr-btns">
-      <a class="mr-btn" href="#mr-shop">강의 둘러보기 →</a>
+      <a class="mr-btn" href="#mr-shop">전자책 둘러보기 →</a>
       <a class="mr-btn ghost" href="#mr-free">무료 부업 지도 받기</a>
     </div>
     <div class="mr-stats">
       <div><b>5개 루트</b><span>AI·SNS·제휴·소싱·숏폼</span></div>
-      <div><b>전자책 5 · VOD 3</b><span>결제 즉시 열람</span></div>
+      <div><b>전자책 5권</b><span>권당 19,900원</span></div>
       <div><b>0원부터</b><span>초기비용 없는 루트 포함</span></div>
       <div><b>평생 소장</b><span>전자책 PDF 다운로드</span></div>
     </div>
@@ -149,56 +151,28 @@
       <a class="mr-route" href="#mr-shop" data-go="ebook"><span class="ic">🤖</span><h3>AI 딸깍 콘텐츠</h3><p>Claude·ChatGPT로 PDF·템플릿을 만들어 파는 구조</p><dl><dt>초기비용</dt><dd>0원~</dd><dt>하루</dt><dd>1~2시간</dd></dl></a>
       <a class="mr-route" href="#mr-shop" data-go="ebook"><span class="ic">🧵</span><h3>스레드 오가닉</h3><p>광고비 없이 팔로워를 모아 내 상품으로 연결</p><dl><dt>초기비용</dt><dd>0원</dd><dt>하루</dt><dd>30분~</dd></dl></a>
       <a class="mr-route" href="#mr-shop" data-go="ebook"><span class="ic">🔗</span><h3>제휴 마케팅</h3><p>쿠팡파트너스·제휴 링크로 남의 상품 팔고 수수료</p><dl><dt>초기비용</dt><dd>0원</dd><dt>하루</dt><dd>1시간~</dd></dl></a>
-      <a class="mr-route" href="#mr-shop" data-go="vod"><span class="ic">📦</span><h3>중국 소싱 커머스</h3><p>1688 소싱부터 스마트스토어·자사몰 판매까지</p><dl><dt>초기비용</dt><dd>30만 원~</dd><dt>하루</dt><dd>2시간~</dd></dl></a>
-      <a class="mr-route" href="#mr-shop" data-go="vod"><span class="ic">🎬</span><h3>숏폼 수익화</h3><p>릴스·쇼츠로 상품을 팔거나 제작 대행 받기</p><dl><dt>초기비용</dt><dd>0원~</dd><dt>하루</dt><dd>1~2시간</dd></dl></a>
+      <a class="mr-route" href="#mr-shop" data-go="ebook"><span class="ic">📦</span><h3>중국 소싱 커머스</h3><p>1688 소싱부터 스마트스토어·자사몰 판매까지</p><dl><dt>초기비용</dt><dd>30만 원~</dd><dt>하루</dt><dd>2시간~</dd></dl></a>
+      <a class="mr-route" href="#mr-shop" data-go="ebook"><span class="ic">🎬</span><h3>숏폼 수익화</h3><p>릴스·쇼츠로 상품을 팔거나 제작 대행 받기</p><dl><dt>초기비용</dt><dd>0원~</dd><dt>하루</dt><dd>1~2시간</dd></dl></a>
     </div>
   </div></section>
 
   <section class="sec" id="mr-shop" style="padding-top:24px"><div class="w">
     <div class="eb">SHOP</div>
-    <h2>전자책 &amp; VOD</h2>
-    <div class="mr-tabs">
-      <button class="mr-tab on" data-tab="all">전체</button>
-      <button class="mr-tab" data-tab="ebook">전자책</button>
-      <button class="mr-tab" data-tab="vod">VOD</button>
-    </div>
+    <h2>전자책</h2>
+    <p class="lead">PDF로 바로 받아 오늘 저녁부터 따라 하세요. 결제 후 마이페이지에서 다운로드합니다.</p>
 
     <div class="mr-grp" data-grp="ebook">
       <div class="mr-grid">
-        <div class="mr-card"><div class="mr-cover c1"><small>EBOOK 01</small><strong>AI 딸깍<br>전자책 공장</strong></div><div class="mr-body"><div class="mr-tag"><span>PDF</span><span>AI</span><span>입문</span></div><p>주제 찾기부터 목차·본문·표지·판매 페이지까지 AI로 하루에 전자책 한 권 만드는 프롬프트 세트.</p><div class="mr-price"><b>19,900원</b><a href="#P-EB1" data-p="EB1">구매하기</a></div></div></div>
-        <div class="mr-card"><div class="mr-cover c2"><small>EBOOK 02</small><strong>스레드로<br>0원 집객</strong></div><div class="mr-body"><div class="mr-tag"><span>PDF</span><span>SNS</span><span>템플릿</span></div><p>팔로워 0에서 시작하는 스레드 글 공식, 터진 글 구조 분석, 내 상품으로 넘기는 DM 흐름.</p><div class="mr-price"><b>19,900원</b><a href="#P-EB2" data-p="EB2">구매하기</a></div></div></div>
-        <div class="mr-card"><div class="mr-cover c3"><small>EBOOK 03</small><strong>1688 소싱<br>실전 노트</strong></div><div class="mr-body"><div class="mr-tag"><span>PDF</span><span>커머스</span><span>체크리스트</span></div><p>중국 공장 찾기, 샘플·단가 협상, 배대지·통관, 첫 발주 전에 반드시 확인할 것들.</p><div class="mr-price"><b>19,900원</b><a href="#P-EB3" data-p="EB3">구매하기</a></div></div></div>
-        <div class="mr-card"><div class="mr-cover c4"><small>EBOOK 04</small><strong>제휴 링크로<br>월세 벌기</strong></div><div class="mr-body"><div class="mr-tag"><span>PDF</span><span>제휴</span><span>입문</span></div><p>쿠팡파트너스·제휴 마케팅 세팅, 클릭이 나오는 콘텐츠 유형, 정책 위반 피하는 법.</p><div class="mr-price"><b>19,900원</b><a href="#P-EB4" data-p="EB4">구매하기</a></div></div></div>
-        <div class="mr-card"><div class="mr-cover c5"><small>EBOOK 05</small><strong>숏폼 수익화<br>입문 가이드</strong></div><div class="mr-body"><div class="mr-tag"><span>PDF</span><span>릴스</span><span>입문</span></div><p>릴스로 돈 버는 세 가지 방법, 첫 3초 훅 공식, 조회수를 판매로 바꾸는 CTA까지.</p><div class="mr-price"><b>19,900원</b><a href="#P-EB5" data-p="EB5">구매하기</a></div></div></div>
+        <div class="mr-card"><div class="mr-cover img"><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@3b126cdbc59b0402af93a7c100db4a417eb7738d/money/EB1.jpg" alt="" loading="lazy"></div><div class="mr-body"><div class="mr-tag"><span>PDF</span><span>AI</span><span>입문</span></div><p>주제 찾기부터 목차·본문·표지·판매 페이지까지 AI로 하루에 전자책 한 권 만드는 프롬프트 세트.</p><div class="mr-price"><b>19,900원</b><a href="#P-EB1" data-p="EB1">구매하기</a></div></div></div>
+        <div class="mr-card"><div class="mr-cover img"><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@3b126cdbc59b0402af93a7c100db4a417eb7738d/money/EB2.jpg" alt="" loading="lazy"></div><div class="mr-body"><div class="mr-tag"><span>PDF</span><span>SNS</span><span>템플릿</span></div><p>팔로워 0에서 시작하는 스레드 글 공식, 터진 글 구조 분석, 내 상품으로 넘기는 DM 흐름.</p><div class="mr-price"><b>19,900원</b><a href="#P-EB2" data-p="EB2">구매하기</a></div></div></div>
+        <div class="mr-card"><div class="mr-cover img"><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@3b126cdbc59b0402af93a7c100db4a417eb7738d/money/EB3.jpg" alt="" loading="lazy"></div><div class="mr-body"><div class="mr-tag"><span>PDF</span><span>커머스</span><span>체크리스트</span></div><p>중국 공장 찾기, 샘플·단가 협상, 배대지·통관, 첫 발주 전에 반드시 확인할 것들.</p><div class="mr-price"><b>19,900원</b><a href="#P-EB3" data-p="EB3">구매하기</a></div></div></div>
+        <div class="mr-card"><div class="mr-cover img"><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@3b126cdbc59b0402af93a7c100db4a417eb7738d/money/EB4.jpg" alt="" loading="lazy"></div><div class="mr-body"><div class="mr-tag"><span>PDF</span><span>제휴</span><span>입문</span></div><p>쿠팡파트너스·제휴 마케팅 세팅, 클릭이 나오는 콘텐츠 유형, 정책 위반 피하는 법.</p><div class="mr-price"><b>19,900원</b><a href="#P-EB4" data-p="EB4">구매하기</a></div></div></div>
+        <div class="mr-card"><div class="mr-cover img"><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@3b126cdbc59b0402af93a7c100db4a417eb7738d/money/EB5.jpg" alt="" loading="lazy"></div><div class="mr-body"><div class="mr-tag"><span>PDF</span><span>릴스</span><span>입문</span></div><p>릴스로 돈 버는 세 가지 방법, 첫 3초 훅 공식, 조회수를 판매로 바꾸는 CTA까지.</p><div class="mr-price"><b>19,900원</b><a href="#P-EB5" data-p="EB5">구매하기</a></div></div></div>
       </div>
     </div>
 
-    <div class="mr-grp" data-grp="vod" style="margin-top:14px">
-      <div class="mr-grid v">
-        <div class="mr-card"><div class="mr-cover c5"><span class="play"></span><small>VOD 01</small><strong>0원으로 시작하는<br>숏폼 수익화</strong></div><div class="mr-body"><div class="mr-tag"><span>VOD</span><span>6개월 수강</span><span>릴스</span></div><p>촬영·편집·훅 공식부터 릴스로 상품 팔기, 제작 대행 첫 고객 받기까지.</p><div class="mr-price"><b>149,000원</b><a class="soon">오픈 예정</a></div></div></div>
-        <div class="mr-card"><div class="mr-cover c6"><span class="play"></span><small>VOD 02</small><strong>소싱부터 판매까지<br>나만의 브랜드 커머스</strong></div><div class="mr-body"><div class="mr-tag"><span>VOD</span><span>6개월 수강</span><span>커머스</span></div><p>1688 소싱, 상세페이지, 자사몰·스마트스토어 세팅, 첫 광고 집행까지 실제 화면으로.</p><div class="mr-price"><b>199,000원</b><a class="soon">오픈 예정</a></div></div></div>
-        <div class="mr-card"><div class="mr-cover c7"><span class="play"></span><small>VOD 03</small><strong>AI 이미지·영상<br>대행 부업</strong></div><div class="mr-body"><div class="mr-tag"><span>VOD</span><span>6개월 수강</span><span>AI</span></div><p>AI로 상품컷·숏폼을 만들어 소상공인에게 파는 법. 포트폴리오, 가격표, 견적까지.</p><div class="mr-price"><b>129,000원</b><a class="soon">오픈 예정</a></div></div></div>
-      </div>
-    </div>
   </div></section>
 
-  <section class="sec dark" id="mr-pass"><div class="w mr-pass">
-    <div>
-      <div class="eb">ALL PASS</div>
-      <h2>다 보고 고르고 싶다면,<br>올패스</h2>
-      <p class="lead">전자책 5권과 VOD 3개를 한 번에. 새로 나오는 전자책도 이용 기간 동안 추가 결제 없이 열립니다.</p>
-    </div>
-    <div class="mr-passbox">
-      <span class="ribbon">VOD 오픈과 함께 공개</span>
-      <ul>
-        <li>전자책 5권 (PDF 평생 소장)<span>99,500원</span></li>
-        <li>VOD 3개 (6개월 수강)<span>477,000원</span></li>
-        <li>이용 기간 중 신규 전자책<span>포함</span></li>
-      </ul>
-      <div class="sum"><s>576,500원</s><b>299,000원</b><i>48% 할인</i></div>
-      <a class="mr-btn soon">오픈 예정</a>
-    </div>
-  </div></section>
 
   <section class="sec"><div class="w">
     <div class="eb">HOW IT WORKS</div>
@@ -207,7 +181,7 @@
       <div><h3>회원가입</h3><p>카카오·네이버로 10초 가입</p></div>
       <div><h3>결제</h3><p>카드·간편결제·계좌이체</p></div>
       <div><h3>바로 열람</h3><p>전자책은 마이페이지에서 PDF 다운로드</p></div>
-      <div><h3>강의실 입장</h3><p>VOD는 ‘내 강의실’에서 PC·모바일 시청</p></div>
+      <div><h3>바로 실행</h3><p>PC·모바일·태블릿 어디서나 열람</p></div>
     </div>
   </div></section>
 
@@ -226,22 +200,16 @@
     <div class="eb">FAQ</div>
     <h2>자주 묻는 질문</h2>
     <div class="mr-faq">
-      <details><summary>완전 초보도 따라 할 수 있나요?</summary><p>네. 모든 전자책과 VOD는 ‘처음 하는 사람’ 기준으로 순서대로 따라 하게 만들었습니다. 무엇부터 할지 모르겠다면 무료 부업 지도부터 보세요.</p></details>
-      <details><summary>VOD는 언제까지 볼 수 있나요?</summary><p>결제일로부터 6개월 동안 ‘내 강의실’에서 무제한 시청할 수 있습니다. PC와 모바일 모두 됩니다.</p></details>
-      <details><summary>전자책은 어떻게 받나요?</summary><p>결제 후 마이페이지 &gt; 주문내역에서 PDF를 바로 다운로드합니다. 다운로드한 파일은 평생 소장할 수 있습니다.</p></details>
-      <details><summary>환불되나요?</summary><p>전자책은 다운로드 전, VOD는 강의 시청 전이라면 결제일로부터 7일 이내 전액 환불됩니다. 디지털 콘텐츠 특성상 다운로드하거나 시청을 시작한 뒤에는 「전자상거래법」 제17조 제2항에 따라 청약철회가 제한됩니다.</p></details>
-      <details><summary>수익이 보장되나요?</summary><p>아니요. 강의는 방법과 실행 순서를 알려드릴 뿐, 수익은 개인의 실행량과 시장 상황에 따라 다릅니다. 과장된 수익 약속은 하지 않습니다.</p></details>
+      <details><summary>완전 초보도 따라 할 수 있나요?</summary><p>네. 모든 전자책은 ‘처음 하는 사람’ 기준으로 순서대로 따라 하게 만들었습니다. 무엇부터 할지 모르겠다면 무료 부업 지도부터 보세요.</p></details>
+            <details><summary>전자책은 어떻게 받나요?</summary><p>결제 후 마이페이지 &gt; 주문내역에서 PDF를 바로 다운로드합니다. 다운로드한 파일은 평생 소장할 수 있습니다.</p></details>
+      <details><summary>환불되나요?</summary><p>다운로드 전이라면 결제일로부터 7일 이내 전액 환불됩니다. 디지털 콘텐츠 특성상 다운로드한 뒤에는 「전자상거래법」 제17조 제2항에 따라 청약철회가 제한됩니다.</p></details>
+      <details><summary>수익이 보장되나요?</summary><p>아니요. 전자책은 방법과 실행 순서를 알려드릴 뿐, 수익은 개인의 실행량과 시장 상황에 따라 다릅니다. 과장된 수익 약속은 하지 않습니다.</p></details>
       <details><summary>세금계산서·현금영수증 발행되나요?</summary><p>네. 결제 시 현금영수증을 신청하거나, 사업자는 고객센터로 세금계산서를 요청해 주세요.</p></details>
     </div>
   </div></section>
 
-  <div class="w mr-note">※ 본 강의와 전자책에 소개된 사례·수치는 이해를 돕기 위한 예시이며, 동일한 수익을 보장하지 않습니다. 저작권은 머니루트에 있으며 무단 공유·재판매 시 법적 조치될 수 있습니다.</div>
-
-  <footer class="mr-foot"><div class="w">
-    주식회사 씨에스제이솔루션 | 대표 : 최수진 | 사업자등록번호 : 815-81-02850 | 통신판매업신고 : 2023-서울중구-0125<br>
-    주소 : 서울특별시 중구 동호로14길 19 (신당동) 3층 330호 | 고객센터 : 070-4320-0801 (평일 10:00~18:00) | 개인정보보호책임자 : 최수진<br>
-    © MONEY ROUTE. All Rights Reserved. · <a href="/?mode=privacy">개인정보처리방침</a>
-  </div></footer>
+  <div class="w mr-note">※ 본 전자책에 소개된 사례·수치는 이해를 돕기 위한 예시이며, 동일한 수익을 보장하지 않습니다. 저작권은 머니루트에 있으며 무단 공유·재판매 시 법적 조치될 수 있습니다.<br>
+    통신판매업신고 2023-서울중구-0125 · 고객센터 070-4320-0801 (평일 10:00~18:00) · <a href="/?mode=privacy">개인정보처리방침</a></div>
 </div>
 
 <script>
