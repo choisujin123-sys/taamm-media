@@ -42,15 +42,13 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
 </div></div>
 
 <div class="tm-band"><div class="tm-in">
- <h2>자막만 바꿔도 <span>새로운 소재</span></h2>
- <p class="tm6-sub">가운데 선을 움직여 비교해 보세요</p>
- <div class="tm-cmp" id="tm-cmp">
-  <canvas width="540" height="960"></canvas>
-  <video muted loop playsinline preload="metadata"></video>
-  <div class="tm-bar"></div><span class="tm-l" style="left:10px">A</span><span class="tm-l" style="right:10px">A′</span>
-  <input id="tm-split" type="range" min="0" max="100" value="50" aria-label="A와 A′ 자막 템플릿 비교">
+ <h2>타겟이 바뀌면, <span>스토리도 바뀝니다</span></h2>
+ <p class="tm6-sub">같은 제품, 고민마다 다른 이야기</p>
+ <div class="tm7">
+  <div class="tm7-r"><div class="tm7-t"><p>두피 열감</p><h3>히터 바람에 <br>두피가 뜨거운 분</h3></div><ol><li><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@6f1647d7075d65f069fe5f5aff8c85c3d64740fb/story/a1.webp" width="540" height="432" loading="lazy" alt=""><small>첫 장면</small><p>겨울엔 “여기”부터!</p></li><li><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@6f1647d7075d65f069fe5f5aff8c85c3d64740fb/story/a2.webp" width="540" height="432" loading="lazy" alt=""><small>공감</small><p>하루 종일 쐬는 히터 바람</p></li><li><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@6f1647d7075d65f069fe5f5aff8c85c3d64740fb/story/a3.webp" width="540" height="432" loading="lazy" alt=""><small>마무리</small><p>뜨거운 두피를 시원하게</p></li></ol></div>
+  <div class="tm7-r"><div class="tm7-t"><p>두피 각질</p><h3>검은 옷 입기 <br>망설여지는 분</h3></div><ol><li><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@6f1647d7075d65f069fe5f5aff8c85c3d64740fb/story/b1.webp" width="540" height="432" loading="lazy" alt=""><small>첫 장면</small><p>어깨에 눈 내리는 분?</p></li><li><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@6f1647d7075d65f069fe5f5aff8c85c3d64740fb/story/b2.webp" width="540" height="432" loading="lazy" alt=""><small>공감</small><p>겨울만 되면 두피에 각질</p></li><li><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@6f1647d7075d65f069fe5f5aff8c85c3d64740fb/story/b3.webp" width="540" height="432" loading="lazy" alt=""><small>마무리</small><p>검은 코트, 맘 편히 입고 싶은 분</p></li></ol></div>
+  <div class="tm7-r"><div class="tm7-t"><p>머리빠짐</p><h3>가르마가 <br>신경 쓰이는 분</h3></div><ol><li><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@6f1647d7075d65f069fe5f5aff8c85c3d64740fb/story/c1.webp" width="540" height="432" loading="lazy" alt=""><small>첫 장면</small><p>가르마부터 보이는 분?</p></li><li><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@6f1647d7075d65f069fe5f5aff8c85c3d64740fb/story/c2.webp" width="540" height="432" loading="lazy" alt=""><small>공감</small><p>감을 때마다 빠지는 머리</p></li><li><img src="https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@6f1647d7075d65f069fe5f5aff8c85c3d64740fb/story/c3.webp" width="540" height="432" loading="lazy" alt=""><small>마무리</small><p>오늘 샴푸 후부터 써보세요</p></li></ol></div>
  </div>
- <button class="tm6-snd" id="tm-snd" type="button" aria-pressed="false">소리 켜기</button>
 </div></div>
 
 <div class="tm-band tm6-light"><div class="tm-in">
@@ -161,14 +159,6 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
 #taamm-test .tm-vid button span{position:absolute;left:10px;bottom:10px;background:#000c;border-radius:99px;padding:6px 13px;font-size:14px;font-weight:600}
 #taamm-test .tm-vid[data-full] button span{bottom:44%;left:50%;translate:-50% 0;white-space:nowrap}
 #taamm-test .tm-vid.tm-on button{display:none}
-#taamm-test .tm-cmp{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#222;--x:50%}
-#taamm-test .tm-cmp canvas{width:100%;height:100%;display:block}
-#taamm-test .tm-cmp video{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
-#taamm-test .tm-cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
-#taamm-test .tm-bar{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
-#taamm-test .tm-bar::after{content:"◂ ▸";position:absolute;top:80%;left:50%;translate:-50% -50%;background:#fff;color:#111;border-radius:99px;width:48px;height:48px;display:grid;place-items:center;font-size:15px;white-space:nowrap}
-#taamm-test .tm-cmp:has(:focus-visible){outline:3px solid #fff;outline-offset:3px}
-#taamm-test .tm-cmp .tm-l{position:absolute;top:10px;background:#000c;border-radius:99px;padding:4px 12px;font-size:14px;font-weight:700;pointer-events:none}
 #taamm-test .tm-vs{background:#fff;color:#111}
 @media(max-width:640px){
 #taamm-test{font-size:17px;line-height:1.7;--soft:#cfcac8}
@@ -179,7 +169,6 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
 #taamm-test .tm5-works{padding:88px 0}
 #taamm-test .tm5-works .tm-in{width:calc(100% - 48px)}
 #taamm-test .tm5-strip{margin-top:36px}
-#taamm-test .tm-cmp{width:80%;margin:0 auto}
 .tmx{padding:88px 24px!important}
 .tmx h2,.tm5-cta h2{font-size:30px!important;line-height:1.3!important}
 .tmx .tmx-g{margin-top:40px!important;gap:20px!important}
@@ -212,9 +201,23 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
 #taamm-test .tm6-vs>div{padding:44px 12px;border-radius:20px;background:#f1efee;color:#55504e;font-size:18px;font-weight:600}
 #taamm-test .tm6-vs strong{display:block;margin:8px 0;font-size:clamp(56px,8vw,104px);font-weight:800;line-height:1.15;letter-spacing:-.05em}
 #taamm-test .tm6-vs .tm6-us{background:var(--grad);color:#0a0a0a}
-#taamm-test .tm6-note{margin-top:24px;font-size:15px;color:#6b6664}
-#taamm-test .tm-cmp{width:min(320px,80%);margin:56px auto 0}
-#taamm-test .tm6-snd{margin-top:24px;min-height:50px;padding:0 26px;border-radius:99px;border:1px solid #fff;background:none;color:#fff;font-weight:600;cursor:pointer}
+#taamm-test .tm7{max-width:1040px;margin:clamp(48px,5vw,72px) auto 0}
+#taamm-test .tm7-r{display:grid;grid-template-columns:230px 1fr;gap:32px;align-items:center;padding:36px 0;border-top:1px solid #2a2726;text-align:left}
+#taamm-test .tm7-t p{display:inline-block;font-size:16px;font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+#taamm-test .tm7-t h3{margin-top:8px;font-size:25px;line-height:1.35;font-weight:800}
+#taamm-test .tm7 ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#taamm-test .tm7 img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:12px;background:#222}
+#taamm-test .tm7 small{display:block;margin-top:14px;font-size:14px;line-height:1.4;color:#a29c99}
+#taamm-test .tm7 li p{margin-top:3px;font-size:17px;line-height:1.45;font-weight:600;text-wrap:balance}
+@media(max-width:860px){
+#taamm-test .tm7-r{grid-template-columns:1fr;gap:20px;padding:36px 0}
+#taamm-test .tm7-t h3 br{display:none}
+#taamm-test .tm7-t h3{margin-top:4px;font-size:22px}
+#taamm-test .tm7 ol{gap:10px}
+#taamm-test .tm7 img{aspect-ratio:1}
+#taamm-test .tm7 small{margin-top:10px;font-size:13px}
+#taamm-test .tm7 li p{font-size:15px}
+}
 #taamm-test .tm6-steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:64px}
 #taamm-test .tm6-steps li{font-size:19px;font-weight:700;letter-spacing:-.02em;text-align:center}
 #taamm-test .tm6-steps i{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 16px;border-radius:50%;background:#0a0a0a;color:#fff;font-style:normal;font-size:20px;font-weight:800}
@@ -255,9 +258,6 @@ const FILES = {
   // D 두피 각질 (비포·애프터)
   d_flake_video: 'https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@bbc6eb432cabc3369f9e90bd6484a4fd907cbc8e/five/v2/d_flake.mp4',
   d_flake_image: 'https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@bbc6eb432cabc3369f9e90bd6484a4fd907cbc8e/five/v2/d_flake.jpg',
-  // A와 A′ 비교 슬라이드
-  compare_a_video: 'https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@bbc6eb432cabc3369f9e90bd6484a4fd907cbc8e/five/v2/compare_a.mp4',
-  compare_a_image: 'https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@bbc6eb432cabc3369f9e90bd6484a4fd907cbc8e/five/v2/compare_a.jpg',
   // E 숏 후킹 영상
   hook_video: 'https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@bbc6eb432cabc3369f9e90bd6484a4fd907cbc8e/five/v2/hook.mp4',
   hook_image: 'https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@bbc6eb432cabc3369f9e90bd6484a4fd907cbc8e/five/v2/hook.jpg',
@@ -273,7 +273,7 @@ for(const box of root.querySelectorAll('.tm-vid')){
  const v=box.firstChild;v.muted=true;all.push(v);seen.observe(v);
  v.ontimeupdate=()=>{if(!v.controls&&!full&&v.currentTime>=+loop)v.currentTime=0};
  v.onended=()=>rest(v);
- box.lastChild.onclick=()=>{all.forEach(o=>o!==v&&o.controls&&rest(o));sound(false);box.classList.add('tm-on');v.controls=true;v.muted=false;v.currentTime=0;go(v)};
+ box.lastChild.onclick=()=>{all.forEach(o=>o!==v&&o.controls&&rest(o));box.classList.add('tm-on');v.controls=true;v.muted=false;v.currentTime=0;go(v)};
 }
 const strip=$('.tm5-strip'),track=strip.firstChild,M='https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@e4c39a6aa79e/',M2='https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@8587122e3dc49283ba14f790d5534fad5a10dc74/';
 for(const dup of [0,1])for(const n of ['11','08','01','12','05','10','09','02','06','07']){
@@ -282,16 +282,5 @@ for(const dup of [0,1])for(const n of ['11','08','01','12','05','10','09','02','
  f.firstChild.muted=true;track.append(f);
 }
 new IntersectionObserver(([e])=>{track.style.animationPlayState=e.isIntersecting?'running':'paused';track.querySelectorAll('video').forEach(v=>e.isIntersecting&&!calm?go(v):v.pause())}).observe(strip);
-const cmp=$('#tm-cmp'),cv=cmp.querySelector('canvas'),g=cv.getContext('2d'),cp=cmp.querySelector('video'),sl=$('#tm-split'),still=new Image();
-const draw=()=>{const s=cp.readyState>1&&(cp.currentTime>0)?cp:still.complete&&still.naturalWidth?still:null;if(!s)return;const x=Math.round(5.4*sl.value);
- if(x)g.drawImage(s,0,0,x,960,0,0,x,960);if(x<540)g.drawImage(s,540+x,0,540-x,960,x,0,540-x,960)};
-still.onload=draw;still.src=FILES.compare_a_image;cp.src=FILES.compare_a_video;
-sl.oninput=()=>{cmp.style.setProperty('--x',sl.value+'%');draw()};
-const tick=()=>{draw();if(!cp.paused)requestAnimationFrame(tick)};
-cp.onplay=tick;cp.onseeked=draw;
-function sound(on){cp.muted=!on;$('#tm-snd').textContent=on?'소리 끄기':'소리 켜기';$('#tm-snd').setAttribute('aria-pressed',on)}
-$('#tm-snd').onclick=()=>{const on=cp.muted;if(on){all.forEach(o=>o.controls&&rest(o));cp.currentTime=0}sound(on);go(cp)};
-const cmpSeen=new IntersectionObserver(([e])=>{if(!e.isIntersecting){cp.pause();sound(false)}else if(!calm)go(cp)},{threshold:.2});
-cmpSeen.observe(cmp);
 }
 </script>
