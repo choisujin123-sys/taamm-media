@@ -6,7 +6,7 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
 .tm5-cta div{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
 .tm5-cta a{display:inline-flex;align-items:center;height:54px;padding:0 30px;border-radius:999px;font-weight:700;font-size:16px;border:1.5px solid #fff;text-decoration:none;color:#fff}
 .tm5-cta a.p{background:#fff;color:#0a0a0a}
-.tm5-strip{overflow:hidden;background:#0a0a0a;padding:0 0 clamp(48px,7vw,96px)}
+#taamm-test .tm5-strip{overflow:hidden;background:#0a0a0a;padding:0 0 clamp(48px,7vw,96px)}
 .tm5-track{display:flex;width:max-content;animation:tm5scroll 60s linear infinite}
 #taamm-test .tm5-track figure{flex:none;width:240px;aspect-ratio:9/16;margin:0 8px 0 0;border-radius:14px;overflow:hidden;background:#1a1a1a}
 #taamm-test .tm5-track video{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
@@ -101,7 +101,7 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
 </div></div>
 
 <div class="tm-band tm-price"><div class="tm-in">
- <div><strong>50만 원</strong><span>메인 1편 + 추가 4편, 총 5편</span><span class="tm-ex">1건 구매 기준 최대 5가지 타겟</span><span class="tm-ex">(타겟 추가 시 비용 별도 / 인플루언서 섭외 비용 별도)</span><span class="tm-ex">그 외 추가 제작은 별도 문의</span></div>
+ <div><strong>50만 원</strong><span>메인 1편 + 추가 4편, 총 5편</span><span class="tm-ex">1건 구매 기준 최대 5가지 타겟</span></div>
  <div><h2>영상 1편 비용으로 5편을 받습니다</h2>
  <p>메인 1편에 타겟을 바꾼 4편을 더합니다.</p></div>
 </div></div>
@@ -314,6 +314,15 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
 #taamm-test .tm-tag{margin-top:10px}
 #taamm-test .tm-price .tm-in,#taamm-test .tm-duo{grid-template-columns:minmax(0,1fr)}
 #taamm-test .tm-duo{gap:36px}
+}
+@media(min-width:641px){
+#taamm-test .tm-price .tm-in{grid-template-columns:auto minmax(0,1fr);gap:10px clamp(32px,7vw,110px);align-items:baseline}
+#taamm-test .tm-price .tm-in>div{display:contents}
+#taamm-test .tm-price strong{grid-area:1/1;margin-left:-.05em}
+#taamm-test .tm-price h2{grid-area:1/2}
+#taamm-test .tm-price span{grid-area:2/1}
+#taamm-test .tm-price .tm-ex{grid-area:3/1;margin-top:-8px}
+#taamm-test .tm-price p{grid-area:2/2;margin:0}
 }
 </style>
 <script>
