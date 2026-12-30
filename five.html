@@ -9,7 +9,7 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
 #taamm-test .tm5-works{background:#0a0a0a;color:#fff;padding:clamp(48px,7vw,96px) 0}
 #taamm-test .tm5-works .tm-in{padding:0;width:calc(100% - 2*max(5vw,16px))}
 #taamm-test .tm5-strip{overflow:hidden;margin-top:40px}
-.tm5-track{display:flex;width:max-content;animation:tm5scroll 108s linear infinite}
+.tm5-track{display:flex;width:max-content;animation:tm5scroll 90s linear infinite}
 #taamm-test .tm5-track figure{flex:none;width:192px;aspect-ratio:9/16;margin:0 8px 0 0;border-radius:14px;overflow:hidden;background:#1a1a1a}
 #taamm-test .tm5-track video{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 @keyframes tm5scroll{to{transform:translateX(-50%)}}
@@ -276,7 +276,7 @@ for(const box of root.querySelectorAll('.tm-vid')){
  box.lastChild.onclick=()=>{all.forEach(o=>o!==v&&o.controls&&rest(o));sound(false);box.classList.add('tm-on');v.controls=true;v.muted=false;v.currentTime=0;go(v)};
 }
 const strip=$('.tm5-strip'),track=strip.firstChild,M='https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@e4c39a6aa79e/',M2='https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@8587122e3dc49283ba14f790d5534fad5a10dc74/';
-for(const dup of [0,1])for(const n of ['11','08','01','12','05','10','03','09','02','06','04','07']){
+for(const dup of [0,1])for(const n of ['11','08','01','12','05','10','09','02','06','07']){
  const f=document.createElement('figure');if(dup)f.setAttribute('aria-hidden','true');
  f.innerHTML=`<video src="${n>10?M2:M}s360/v${n}.mp4" poster="${n>10?M2:M}poster/p${n}.webp" muted loop playsinline preload="none"></video>`;
  f.firstChild.muted=true;track.append(f);
