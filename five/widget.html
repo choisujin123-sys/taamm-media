@@ -6,6 +6,13 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
 .tm5-cta div{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
 .tm5-cta a{display:inline-flex;align-items:center;height:54px;padding:0 30px;border-radius:999px;font-weight:700;font-size:16px;border:1.5px solid #fff;text-decoration:none;color:#fff}
 .tm5-cta a.p{background:#fff;color:#0a0a0a}
+.tm5-strip{overflow:hidden;background:#0a0a0a;padding:0 0 clamp(48px,7vw,96px)}
+.tm5-track{display:flex;width:max-content;animation:tm5scroll 60s linear infinite}
+#taamm-test .tm5-track figure{flex:none;width:240px;aspect-ratio:9/16;margin:0 8px 0 0;border-radius:14px;overflow:hidden;background:#1a1a1a}
+#taamm-test .tm5-track video{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+@keyframes tm5scroll{to{transform:translateX(-50%)}}
+@media(max-width:640px){#taamm-test .tm5-track figure{width:170px}}
+@media(prefers-reduced-motion:reduce){#taamm-test .tm5-strip{overflow-x:auto}.tm5-track{animation:none}}
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <div id="taamm-test">
@@ -31,6 +38,8 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
   </div>
  </div>
 </div></div>
+
+<div class="tm5-strip" role="region" aria-label="TAAMM이 제작한 광고 영상"><div class="tm5-track"></div></div>
 
 <div>
 <div class="tm-band tm-vs"><div class="tm-in">
@@ -99,11 +108,65 @@ body,#doz_body,#doz_main,#doz_body .doz_sys{background:#0a0a0a!important}
 </div>
 </div>
 
-<section class="tm5-cta"><h2>영상 5편 제작 문의</h2><div><a class="p" href="/#tm-contact">상담 신청 →</a><a href="https://open.kakao.com/o/sPrkOhTi" target="_blank" rel="noopener">카카오톡 상담 →</a></div></section>
+<!-- tmx:start -->
+<style>
+.tmx{background:#0a0a0a;color:#fff;padding:96px 20px;font-family:"Pretendard Variable",Pretendard,sans-serif;word-break:keep-all;line-height:1.5}
+.tmx *{box-sizing:border-box}
+.tmx .tmx-in{max-width:1000px;margin:0 auto}
+.tmx h2{margin:0;text-align:center;color:#fff;font-size:clamp(28px,4vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.25}
+.tmx .tmx-g{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
+.tmx .tmx-c{display:flex;flex-direction:column;padding:36px 32px 32px;border-radius:20px;background:#141414;border:1px solid #2c2c2c;color:#fff;text-decoration:none}
+.tmx a.tmx-c{border:1.5px solid #ff6a3d;transition:background .2s}
+.tmx a.tmx-c:hover{background:#1d1917}
+.tmx a.tmx-c:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.tmx .tmx-q{margin:0;color:#c9c6c0;font-size:16px;font-weight:500}
+.tmx h3{margin:6px 0 0;color:#fff;font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
+.tmx .tmx-p{margin:22px 0 0;color:#fff;font-size:clamp(38px,4.6vw,50px);font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.tmx .tmx-p small{font-size:.44em;font-weight:700;letter-spacing:-.02em;margin:0 5px 0 0;color:inherit}
+.tmx .tmx-p small+small,.tmx .tmx-p .tmx-w{margin:0 0 0 4px}
+.tmx ul{list-style:none;margin:22px 0 28px;padding:20px 0 0;border-top:1px solid #2c2c2c}
+.tmx li{margin:0 0 8px;padding:0;color:#d6d3ce;font-size:16px;list-style:none}
+.tmx li.tmx-n{color:#96928c;font-size:14.5px}
+.tmx .tmx-go{display:flex;align-items:center;justify-content:center;height:54px;margin-top:auto;border-radius:999px;font-size:16px;font-weight:700}
+.tmx a .tmx-go{background:#fff;color:#0a0a0a}
+.tmx div.tmx-c .tmx-go{color:#96928c;border:1px solid #2c2c2c}
+@media(max-width:760px){.tmx{padding:72px 20px}.tmx .tmx-g{grid-template-columns:1fr;margin-top:32px}.tmx .tmx-c{padding:28px 24px 24px}.tmx h3{font-size:22px}}
+</style>
+<section class="tmx" id="tm-packages"><div class="tmx-in"><h2>필요한 만큼만<br>선택하세요</h2><div class="tmx-g">
+<div class="tmx-c"><p class="tmx-q">광고는 직접 운영하고, 영상 소재가 필요하다면</p><h3>영상 5편 패키지</h3><p class="tmx-p">50만<small class="tmx-w">원</small></p><ul><li>메인 1편 + 타겟을 바꾼 4편</li><li>촬영 기간 제외 영업일 5~7일</li><li class="tmx-n">인플루언서 섭외비 별도</li></ul><span class="tmx-go">지금 보고 있는 패키지</span></div>
+<a class="tmx-c" href="/"><p class="tmx-q">광고 관리와 콘텐츠 제작이 모두 필요하다면</p><h3>메타 광고 운영 + 콘텐츠 제작</h3><p class="tmx-p"><small>월</small>250만<small class="tmx-w">원</small></p><ul><li>메타 광고 세팅과 운영</li><li>광고 소재 기획·촬영·편집</li><li class="tmx-n">광고비, VAT 별도</li></ul><span class="tmx-go">250만 원 패키지 보기 →</span></a>
+</div></div></section>
+<!-- tmx:end -->
+<style>
+.tm5-cta p{margin:14px 0 0;color:#9a9a9a;font-size:17px;line-height:1.5}
+.tm5-cta a.k{display:inline-block;height:auto;padding:0;margin-top:4px;border:0;border-bottom:1px solid #fee500;border-radius:0;color:#fee500;font-size:15px}
+#w20261229aea153c4550c5{max-width:560px;margin:0 auto!important;padding:16px 24px 24px!important;box-sizing:border-box}
+#w20261229aea153c4550c5,#w20261229aea153c4550c5 label,#w20261229aea153c4550c5 .title,#w20261229aea153c4550c5 .control-label,#w20261229aea153c4550c5 p,#w20261229aea153c4550c5 span{color:#fff!important;font-family:"Pretendard Variable",Pretendard,sans-serif!important}
+#w20261229aea153c4550c5 input[type=text],#w20261229aea153c4550c5 input[type=tel],#w20261229aea153c4550c5 input[type=email],#w20261229aea153c4550c5 textarea,#w20261229aea153c4550c5 select,#w20261229aea153c4550c5 .form-control{background:#fff!important;color:#111!important;border:0!important;border-radius:12px!important;height:52px;font-size:16px!important;padding:0 16px!important}
+#w20261229aea153c4550c5 ._input_form_submit{width:100%;height:56px;border:0!important;border-radius:14px!important;background:linear-gradient(90deg,#ff7a3d,#ff3d6e)!important;color:#fff!important;font-weight:800!important;font-size:17px!important}
+#w20261229aea153c4550c5 form>.form-group:nth-child(6),#w20261229aea153c4550c5 form>.form-group:nth-child(9),#w20261229aea153c4550c5 form>.form-group:nth-child(10),#w20261229aea153c4550c5 form>.form-group:nth-child(11){display:none!important}
+#w20261229aea153c4550c5 .phonenumber_wrap{display:flex!important;align-items:center;gap:8px;width:100%}
+#w20261229aea153c4550c5 .phonenumber_wrap input{flex:1 1 0;width:auto!important;min-width:0;text-align:center;margin:0!important}
+#w20261229aea153c4550c5 .phonenumber_wrap .line{color:#666!important;flex:none}
+#w20261229aea153c4550c5 form>.form-group{margin:0 0 20px!important;padding:0!important}
+#w20261229aea153c4550c5 .control-label{display:block;font-size:14px!important;font-weight:600;margin:0 0 8px!important;padding:0!important;text-align:left}
+#w20261229aea153c4550c5 .checkbox{margin:0!important;padding:0!important}
+#w20261229aea153c4550c5 .checkbox label{display:flex!important;gap:10px;align-items:flex-start;padding:0!important;font-size:13.5px!important;line-height:1.5}
+#w20261229aea153c4550c5 .checkbox label span{color:#bdbdbd!important}
+#w20261229aea153c4550c5 ._input_form_submit,#w20261229aea153c4550c5 .btn-wrap,#w20261229aea153c4550c5 .text-center{margin-left:0!important;margin-right:0!important}
+#w20261229aea153c4550c5 ._input_form_submit{display:block;width:100%!important;min-width:0!important;margin-top:8px!important}
+#w20261229aea153c4550c5 ._input_form_submit{display:flex!important;align-items:center!important;justify-content:center!important;padding:0 24px!important;line-height:1!important}
+#w20261229aea153c4550c5 .checkbox-styled label span:before{top:1px!important}
+@media(max-width:860px){#w20261229aea153c4550c5{padding:12px 20px 24px!important}}
+</style>
+<section class="tm5-cta" id="tm5-contact" style="padding-bottom:16px"><h2>영상 5편 제작 문의</h2><p>브랜드명과 연락처만 남겨 주세요.</p><p><a class="k" href="https://open.kakao.com/o/sPrkOhTi" target="_blank" rel="noopener">카카오톡으로 바로 상담하기</a></p></section>
+<div id="tm5-form"></div>
+<script>(function(){if(/\/admin/.test(location.pathname))return;var f=document.getElementById('w20261229aea153c4550c5'),t=document.getElementById('tm5-form');if(f&&t)t.appendChild(f)})();</script>
 <style>.tmf{background:#0a0a0a;padding:40px 20px 48px;text-align:center;font-family:Pretendard,'Pretendard Variable','Noto Sans KR',sans-serif;color:#77746E;font-size:12.5px;line-height:1.8;word-break:keep-all}.tmf p{margin:0}.tmf a{color:#77746E;text-decoration:underline;text-underline-offset:2px}.tmf a:hover{color:#C9C6C0}</style>
 <footer class="tmf" id="tmf">
 <p>주식회사 씨에스제이솔루션 | 대표 : 최수진 | 사업자등록번호 : 815-81-02850</p>
-<p class="tmfam" style="margin:0 0 6px">FAMILY SITE&nbsp;&nbsp;<a href="/" style="text-decoration:none;color:#C9C6C0">TAAMM 광고 소재 대행</a> · <a href="/intro" style="text-decoration:none;color:#C9C6C0">TAAMM 소개서</a> · <a href="/money" style="text-decoration:none;color:#C9C6C0">머니루트 전자책</a></p>
+<p>서울 중구 동호로14길 19 (신당동, 고마운빌딩) 3층 330호 | poq3337@naver.com</p>
+<p class="tmfam" style="margin:0 0 6px">FAMILY SITE&nbsp;&nbsp;<a href="/" style="text-decoration:none;color:#C9C6C0">TAAMM 광고 소재 대행</a> · <a href="/intro" style="text-decoration:none;color:#C9C6C0">TAAMM 소개서</a></p>
 <p>© TAAMM Creative. All Rights Reserved. · <a href="/?mode=privacy">개인정보처리방침</a></p>
 </footer>
 <style>
@@ -286,6 +349,13 @@ for(const box of root.querySelectorAll('.tm-vid')){
  v.onended=()=>rest(v);
  box.lastChild.onclick=()=>{all.forEach(o=>o!==v&&o.controls&&rest(o));sound(false);box.classList.add('tm-on');v.controls=true;v.muted=false;v.currentTime=0;go(v)};
 }
+const strip=$('.tm5-strip'),track=strip.firstChild,M='https://cdn.jsdelivr.net/gh/choisujin123-sys/taamm-media@e4c39a6aa79e/';
+for(const dup of [0,1])for(const n of ['08','01','05','10','03','09','02','06','04','07']){
+ const f=document.createElement('figure');if(dup)f.setAttribute('aria-hidden','true');
+ f.innerHTML=`<video src="${M}s360/v${n}.mp4" poster="${M}poster/p${n}.webp" muted loop playsinline preload="none"></video>`;
+ f.firstChild.muted=true;track.append(f);
+}
+new IntersectionObserver(([e])=>{track.style.animationPlayState=e.isIntersecting?'running':'paused';track.querySelectorAll('video').forEach(v=>e.isIntersecting&&!calm?go(v):v.pause())}).observe(strip);
 const cmp=$('#tm-cmp'),cv=cmp.querySelector('canvas'),g=cv.getContext('2d'),cp=cmp.querySelector('video'),sl=$('#tm-split'),still=new Image();
 const draw=()=>{const s=cp.readyState>1&&(cp.currentTime>0)?cp:still.complete&&still.naturalWidth?still:null;if(!s)return;const x=Math.round(5.4*sl.value);
  if(x)g.drawImage(s,0,0,x,960,0,0,x,960);if(x<540)g.drawImage(s,540+x,0,540-x,960,x,0,540-x,960)};
